@@ -1,0 +1,19 @@
+# Environment files — never commit secrets
+.env
+**/.env
+
+# LinkedIn session cookies
+**/.linkedin_cookies.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+Pipfile.lock
+
+# Output data
+**/output/
+
+# IDE
+.idea/
+.vscode/
