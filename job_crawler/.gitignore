@@ -1,0 +1,8 @@
+.env
+.linkedin_cookies.json
+output/
+__pycache__/
+*.pyc
+.venv/
+Pipfile.lock
+.idea/
